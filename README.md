@@ -1,12 +1,12 @@
 # Hi👋,Im Everton Vieira
 🚀 ** Junior software Enginner  **
 
-🇧🇷 Brazil
+ 🇧🇷 Brazil
 
-I build **scalable products**, **SaaS platforms**, and **high-performance web systems**.  
-I’m deeply focused on **architecture, performance, clean code, and business-driven solutions**.
+I’m a **Full Stack Developer in progress**, focused on building **web applications** and turning **ideas into code**.
 
-I also create content and share knowledge on **software development, SaaS, and tech entrepreneurship**.
+Currently learning and working with **JavaScript, React, Node.js, SQL, and Git**, while building **academic and personal projects** to improve my skills and explore **new technologies**. 🚀
+
 
 ---
 

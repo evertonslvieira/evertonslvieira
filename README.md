@@ -23,7 +23,7 @@ Currently learning and working with **JavaScript, React, Node.js, SQL, and Git**
 
 ---
 
-## 🧠 What I'm Buildin
+## 🧠 What I'm Building
 
 * 🚀 **Full Stack Development**
 * 🎨 **Frontend:** HTML, CSS, JavaScript & React
